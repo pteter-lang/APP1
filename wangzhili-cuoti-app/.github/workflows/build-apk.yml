@@ -26,8 +26,18 @@ jobs:
       - name: Prepare web assets
         run: |
           mkdir -p www
-          cp index.html styles.css app.js db.js ebbinghaus.js scanner.js calendar.js manifest.json sw.js icon.png www/
-
+          cp wangzhili-cuoti-app/index.html \
+             wangzhili-cuoti-app/styles.css \
+             wangzhili-cuoti-app/app.js \
+             wangzhili-cuoti-app/db.js \
+             wangzhili-cuoti-app/ebbinghaus.js \
+             wangzhili-cuoti-app/scanner.js \
+             wangzhili-cuoti-app/calendar.js \
+             wangzhili-cuoti-app/manifest.json \
+             wangzhili-cuoti-app/sw.js \
+             wangzhili-cuoti-app/icon.png \
+             www/
+          
       - name: Install Capacitor and add Android
         run: |
           npm init -y
